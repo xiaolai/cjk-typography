@@ -1,0 +1,54 @@
+{
+  "name": "cjk-typography",
+  "version": "0.1.0",
+  "description": "Configurable CJK typography formatter — spacing, punctuation, quotes, and letter-spacing for Chinese, Japanese, and Korean text",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./css": "./dist/cjk-letter-spacing.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "cjk",
+    "chinese",
+    "japanese",
+    "korean",
+    "typography",
+    "formatting",
+    "letter-spacing",
+    "punctuation",
+    "markdown"
+  ],
+  "author": "xiaolai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaolai/cjk-typography"
+  },
+  "homepage": "https://github.com/xiaolai/cjk-typography#readme",
+  "bugs": {
+    "url": "https://github.com/xiaolai/cjk-typography/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.0.18",
+    "tsup": "^8.5.1",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

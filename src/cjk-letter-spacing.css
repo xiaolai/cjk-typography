@@ -1,0 +1,24 @@
+/**
+ * CJK Letter Spacing
+ *
+ * Apply to CJK text runs for improved readability.
+ * Set --cjk-letter-spacing to control the amount (default: 0.05em).
+ *
+ * Usage:
+ *   import "cjk-typography/css";
+ *
+ *   <span class="cjk-spacing">中文文本</span>
+ *
+ * Or set the CSS variable globally:
+ *   :root { --cjk-letter-spacing: 0.08em; }
+ */
+
+.cjk-spacing {
+  letter-spacing: var(--cjk-letter-spacing, 0.05em);
+}
+
+/* Disable in code blocks */
+pre .cjk-spacing,
+code .cjk-spacing {
+  letter-spacing: 0;
+}
